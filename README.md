@@ -57,30 +57,6 @@ This project is designed for food businesses such as restaurants, cafés, cateri
 
 ---
 
-## 📸 Screenshots
-
-> Coming Soon...
-
-### Home Page
-
-```
-Coming Soon...
-```
-
-### Admin Dashboard
-
-```
-Coming Soon...
-```
-
-### Menu Management
-
-```
-Coming Soon...
-```
-
----
-
 ## 📁 Project Structure
 
 ```
