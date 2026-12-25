@@ -45,39 +45,31 @@ This project is designed for food businesses such as restaurants, cafés, cateri
 
 ## 🛠️ Tech Stack
 
-| Technology | Description |
-|------------|-------------|
-| Next.js 16 | React Framework |
-| TypeScript | Static Typing |
-| Tailwind CSS | Utility-first CSS |
-| shadcn/ui | UI Components |
-| Supabase | Database, Authentication & Storage |
-| PostgreSQL | Database |
-| Vercel | Deployment |
+| Technology   | Description                        |
+| ------------ | ---------------------------------- |
+| Next.js 16   | React Framework                    |
+| TypeScript   | Static Typing                      |
+| Tailwind CSS | Utility-first CSS                  |
+| shadcn/ui    | UI Components                      |
+| Supabase     | Database, Authentication & Storage |
+| PostgreSQL   | Database                           |
+| Vercel       | Deployment                         |
 
 ---
 
 ## 📸 Screenshots
 
-> Coming Soon...
-
 ### Home Page
 
-```
-Coming Soon...
-```
+![Home](docs/site.png)
 
 ### Admin Dashboard
 
-```
-Coming Soon...
-```
+![Admin](docs/cms.png)
 
 ### Menu Management
 
-```
-Coming Soon...
-```
+![Menu](docs/menu.png)
 
 ---
 
@@ -185,7 +177,7 @@ NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY
 
 ## 🌍 Live Demo
 
-Coming Soon
+https://food-profile-app.vercel.app
 
 ---
 
