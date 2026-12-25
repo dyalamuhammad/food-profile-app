@@ -57,7 +57,6 @@ This project is designed for food businesses such as restaurants, cafés, cateri
 
 ---
 
-<<<<<<< HEAD
 ## 📸 Screenshots
 
 ### Home Page
@@ -74,8 +73,6 @@ This project is designed for food businesses such as restaurants, cafés, cateri
 
 ---
 
-=======
->>>>>>> b73f4103c443351b71adc8cf67b25488199cf3c2
 ## 📁 Project Structure
 
 ```
